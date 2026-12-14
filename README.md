@@ -48,5 +48,6 @@ Chrome, Edge, Firefox and Safari (latest versions). The animated gradient border
 MIT — free to use and modify.
 
 # show 
+<img width="1916" height="912" alt="image" src="https://github.com/user-attachments/assets/7046166b-0928-4fa0-b9e3-bad584c10245" />
 
 
